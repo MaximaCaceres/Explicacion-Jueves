@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alumno\\Desktop\\Nueva carpeta\\PracticaClaseFili\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CAE21A22-E4C5-4506-A0DA-41442E8D1C9E}|PracticaClaseFili\\PracticaClaseFili.csproj|c:\\users\\alumno\\desktop\\nueva carpeta\\practicaclasefili\\practicaclasefili\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAE21A22-E4C5-4506-A0DA-41442E8D1C9E}|PracticaClaseFili\\PracticaClaseFili.csproj|solutionrelative:practicaclasefili\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAE21A22-E4C5-4506-A0DA-41442E8D1C9E}|PracticaClaseFili\\PracticaClaseFili.csproj|c:\\users\\alumno\\desktop\\nueva carpeta\\practicaclasefili\\practicaclasefili\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CAE21A22-E4C5-4506-A0DA-41442E8D1C9E}|PracticaClaseFili\\PracticaClaseFili.csproj|solutionrelative:practicaclasefili\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAE21A22-E4C5-4506-A0DA-41442E8D1C9E}|PracticaClaseFili\\PracticaClaseFili.csproj|c:\\users\\alumno\\desktop\\nueva carpeta\\practicaclasefili\\practicaclasefili\\models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAE21A22-E4C5-4506-A0DA-41442E8D1C9E}|PracticaClaseFili\\PracticaClaseFili.csproj|solutionrelative:practicaclasefili\\models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAE21A22-E4C5-4506-A0DA-41442E8D1C9E}|PracticaClaseFili\\PracticaClaseFili.csproj|c:\\users\\alumno\\desktop\\nueva carpeta\\practicaclasefili\\practicaclasefili\\models\\iexportable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAE21A22-E4C5-4506-A0DA-41442E8D1C9E}|PracticaClaseFili\\PracticaClaseFili.csproj|solutionrelative:practicaclasefili\\models\\iexportable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAE21A22-E4C5-4506-A0DA-41442E8D1C9E}|PracticaClaseFili\\PracticaClaseFili.csproj|c:\\users\\alumno\\desktop\\nueva carpeta\\practicaclasefili\\practicaclasefili\\models\\patenteexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAE21A22-E4C5-4506-A0DA-41442E8D1C9E}|PracticaClaseFili\\PracticaClaseFili.csproj|solutionrelative:practicaclasefili\\models\\patenteexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PatenteException.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\Nueva carpeta\\PracticaClaseFili\\PracticaClaseFili\\Models\\PatenteException.cs",
+              "RelativeDocumentMoniker": "PracticaClaseFili\\Models\\PatenteException.cs",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\Nueva carpeta\\PracticaClaseFili\\PracticaClaseFili\\Models\\PatenteException.cs",
+              "RelativeToolTip": "PracticaClaseFili\\Models\\PatenteException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T19:23:01.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IExportable.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\Nueva carpeta\\PracticaClaseFili\\PracticaClaseFili\\Models\\IExportable.cs",
+              "RelativeDocumentMoniker": "PracticaClaseFili\\Models\\IExportable.cs",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\Nueva carpeta\\PracticaClaseFili\\PracticaClaseFili\\Models\\IExportable.cs",
+              "RelativeToolTip": "PracticaClaseFili\\Models\\IExportable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:50:26.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\Nueva carpeta\\PracticaClaseFili\\PracticaClaseFili\\Form1.cs",
+              "RelativeDocumentMoniker": "PracticaClaseFili\\Form1.cs",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\Nueva carpeta\\PracticaClaseFili\\PracticaClaseFili\\Form1.cs",
+              "RelativeToolTip": "PracticaClaseFili\\Form1.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAADwv3EAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:28:50.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\Nueva carpeta\\PracticaClaseFili\\PracticaClaseFili\\Models\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "PracticaClaseFili\\Models\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\Nueva carpeta\\PracticaClaseFili\\PracticaClaseFili\\Models\\Vehiculo.cs",
+              "RelativeToolTip": "PracticaClaseFili\\Models\\Vehiculo.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwDkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:26:20.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\Nueva carpeta\\PracticaClaseFili\\PracticaClaseFili\\Form1.cs",
+              "RelativeDocumentMoniker": "PracticaClaseFili\\Form1.cs",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\Nueva carpeta\\PracticaClaseFili\\PracticaClaseFili\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PracticaClaseFili\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:25:54.445Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

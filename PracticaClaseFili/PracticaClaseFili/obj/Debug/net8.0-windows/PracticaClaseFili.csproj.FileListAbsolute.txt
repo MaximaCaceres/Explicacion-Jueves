@@ -1,0 +1,16 @@
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\bin\Debug\net8.0-windows\PracticaClaseFili.exe
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\bin\Debug\net8.0-windows\PracticaClaseFili.deps.json
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\bin\Debug\net8.0-windows\PracticaClaseFili.runtimeconfig.json
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\bin\Debug\net8.0-windows\PracticaClaseFili.dll
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\bin\Debug\net8.0-windows\PracticaClaseFili.pdb
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\obj\Debug\net8.0-windows\PracticaClaseFili.Form1.resources
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\obj\Debug\net8.0-windows\PracticaClaseFili.csproj.GenerateResource.cache
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\obj\Debug\net8.0-windows\PracticaClaseFili.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\obj\Debug\net8.0-windows\PracticaClaseFili.AssemblyInfoInputs.cache
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\obj\Debug\net8.0-windows\PracticaClaseFili.AssemblyInfo.cs
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\obj\Debug\net8.0-windows\PracticaClaseFili.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\obj\Debug\net8.0-windows\PracticaClaseFili.dll
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\obj\Debug\net8.0-windows\refint\PracticaClaseFili.dll
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\obj\Debug\net8.0-windows\PracticaClaseFili.pdb
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\obj\Debug\net8.0-windows\PracticaClaseFili.genruntimeconfig.cache
+C:\Users\Alumno\Desktop\Nueva carpeta\PracticaClaseFili\PracticaClaseFili\obj\Debug\net8.0-windows\ref\PracticaClaseFili.dll
